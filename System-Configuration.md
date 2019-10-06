@@ -12,7 +12,7 @@ available on IP address: **192.168.7.1** which can be used with a web browser.
         width="85%"
         align="center"
         src="https://github.com/iia/thirst/blob/master/.github/res/img/configuration_interface.png" />
-    <p>
+    <p align="center">
         <b>System Configuration Web Interface.</b>
     </p>
 </p>
