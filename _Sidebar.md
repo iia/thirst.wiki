@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/iia/thirst/wiki/Introduction)
+* [Home](https://github.com/iia/thirst/wiki/Home)
 * [Hardware](https://github.com/iia/thirst/wiki/Hardware:-Overview)
   * [LEDs and Buttons](https://github.com/iia/thirst/wiki/Hardware:-LEDs-and-Buttons)
   * [Connections](https://github.com/iia/thirst/wiki/Hardware:-Connections)
