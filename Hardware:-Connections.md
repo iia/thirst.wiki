@@ -1,4 +1,4 @@
-# Connection for Firmware Flashing
+## Connection for Firmware Flashing
 
 To flash the Wio Node the serial USART device must be connected as shown below.
 
