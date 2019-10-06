@@ -1,1 +1,1 @@
-Welcome to the thirst wiki!
+## Welcome to Thirst wiki!
