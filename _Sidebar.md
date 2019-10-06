@@ -1,0 +1,7 @@
+* [Introduction](https://github.com/iia/thirst/wiki/Introduction)
+* [Hardware](https://github.com/iia/thirst/wiki/Hardware:-Overview)
+  * [LEDs and Buttons](https://github.com/iia/thirst/wiki/Hardware:-LEDs-and-Buttons)
+  * [Connections](https://github.com/iia/thirst/wiki/Hardware:-Connections)
+* [Firmware](https://github.com/iia/thirst/wiki/Firmware-:-Overview)
+  * [Building and Flashing](https://github.com/iia/thirst/wiki/Firmware:-Building-and-Flashing)
+* [System Configuration](https://github.com/iia/thirst/wiki/System-Configuration)
