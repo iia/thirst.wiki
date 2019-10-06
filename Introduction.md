@@ -1,11 +1,3 @@
-<p align="center">
-    <img
-        width="170px"
-        alt="Thirst logo"
-        style="text-align: center;"
-        src="https://github.com/iia/thirst/blob/master/.github/res/img/thirst.png" />
-</p>
-
 ## What is Thirst?
 
 Thirst is a system that can monitor soil moisture and send notifications via
