@@ -8,4 +8,7 @@ To flash the Wio Node the serial USART device must be connected as shown below.
     <img
         width="35%"
         src="https://github.com/iia/thirst/blob/master/.github/res/img/hardware_wio_node_pinout.png" />
+    <p align="center">
+        <strong>Port pinout.</strong>
+    </p>
 </p>
