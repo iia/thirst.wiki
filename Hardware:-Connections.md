@@ -16,4 +16,4 @@ Any analog soil moisture sensor can be connected on *PORT1* of the Wio Node. The
 
 ## Connection for Firmware Flashing
 
-Any 3.3V UART serial interface can be used to flash the Wio node with the Thirst firmware. For this purpose the *RX*, *TX* and *GND* pins of the serial interface must be connected to the *GPIO1/TxD*, *GPIO3/RxD* and *GND* pins of *PORT0* respectively. Refer to the graphic *Port pinout* for reference.
+Any 3.3V UART serial interface can be used to flash the Wio Node with the Thirst firmware. For this purpose the *RX*, *TX* and *GND* pins of the serial interface must be connected to the *GPIO1/TxD*, *GPIO3/RxD* and *GND* pins of *PORT0* respectively. Refer to the graphic *Port Pinout* for reference.
