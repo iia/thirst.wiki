@@ -1,33 +1,25 @@
-### SendGrid API v3
-
-The firmware uses [SendGrid](https://sendgrid.com/) API for sending the notification E-mails. Hence if you are
-compiling the firmware you have to provide the SendGrid API v3 key.
-
-:information_source: **_NOTE: The released firmware binaries are already compiled with the key._**
-
 ### Building and Flashing
 
-:information_source: **_NOTE: Currently building and flashing is only supported for Linux based systems._**
+:warning: **_NOTE: Currently building and flashing is only supported on Linux based systems._**
 
 Firmware building and flashing are managed by a Docker image. The image is pulled and used automatically by
 the build and flash scripts. These scripts require a working Docker installation.
 
 Check [Docker documentation](https://docs.docker.com/) for how to install and setup Docker.
 
-There are four scripts for managing building and flashing:
+There are four scripts for managing firmware building and flashing:
 
  * thirst-build.sh
  * thirst-build-flash.sh
  * thirst-flash.sh
  * thirst-erase.sh
 
-:information_source: **_NOTE: Make sure that the Wio Node is in flashing mode before executing any script that communicates over the serial port. Refer to [this table](#button-functions) for switching the Wio Node to flashing mode._**
+:warning: **_NOTE: Make sure that the Wio Node is in *flashing mode* before executing any script that communicates over the serial port. Refer to [this table](https://github.com/iia/thirst/wiki/Hardware:-LEDs-and-Buttons#button-functions) for switching the Wio Node into *flashing mode*._**
 
 ### thirst-build.sh
 
 This script is used to simply build the firmware. After this script has finished executing successfully the
-firmware binaries will be generated in the *firmware/bin* directory. The script takes the SendGrid API v3 key as
-the only argument.
+firmware binaries will be generated in the *firmware/bin* directory. The script takes the *SendGrid API v3* key as the only argument. Refer to [this](#SendGrid-API-v3) for *SendGrid API key*.
 
 ```console
 foo@bar:~/thirst$ ./thirst-build.sh "<GATEWAY_KEY>"
@@ -37,6 +29,7 @@ foo@bar:~/thirst$ ./thirst-build.sh "<GATEWAY_KEY>"
 
 This script is pretty much the same as the *thirst-build.sh* script except that this script will also take care
 of flashing the built firmware. This script takes two arguments:
+
  * SendGrid API v3 key.
  * The serial interface to be used to flash the Wio Node.
 
@@ -50,15 +43,15 @@ Considering */dev/ttyUSB0* is the serial interface to be used for flashing the W
 
 This one can be used to simply flash the firmware. Particularly useful for flashing released firmware binaries
 where no compilation or building is involved. This script must be invoked with two arguments which will specify
-the serial interface to be used for flashing and the firmware .zbin file containing the firmware binaries.
+the serial interface to be used for flashing and the firmware *.zbin* file containing the firmware binaries.
 
-:information_source: **_NOTE: The firmware .zbin file must be placed in the *firmware/* directory for this script to work._**
+:warning: **_NOTE: The firmware *.zbin* file must be placed in the *firmware/* directory for this script to work._**
 
 ```console
-foo@bar:~/thirst$ ./thirst-flash.sh /dev/ttyUSB0 ./thirst_v1.zbin
+foo@bar:~/thirst$ ./thirst-flash.sh /dev/ttyUSB0 ./thirst_vX.zbin
 ```
 
-Considering */dev/ttyUSB0* is the serial interface to be used for flashing the Wio Node and the firmware file *thirst_v1.zbin* is present in *firmware/thirst_v1.zbin*.
+Considering */dev/ttyUSB0* is the serial interface to be used for flashing the Wio Node and the firmware file *thirst_vX.zbin* is present in the *firmware/thirst_v1.zbin* directory.
 
 ### thirst-erase.sh
 
@@ -69,3 +62,10 @@ foo@bar:~/thirst$ ./thirst-erase.sh /dev/ttyUSB0
 ```
 
 Considering */dev/ttyUSB0* is the serial interface to be used for erasing the Wio Node flash.
+
+### SendGrid API v3
+
+The firmware uses [SendGrid](https://sendgrid.com/) API for sending the notification emails. Hence if you are
+compiling the firmware you have to provide the *SendGrid API v3 key*.
+
+:warning: **_NOTE: The released firmware binaries are already compiled with the key._**
