@@ -1,10 +1,3 @@
-The firmware has the following dependencies:
-
- * [ESP8266 Non-OS SDK v2.1.0](https://github.com/espressif/ESP8266_NONOS_SDK/).
- * [libesphttpd](https://github.com/Spritetm/libesphttpd) (commit: b7bb4a625bf4a2c7e7eb699caa244ca7989fd079).
- * [heatshrink v0.4.1](https://github.com/atomicobject/heatshrink).
- * [SendGrid API v3](https://sendgrid.com/docs/API_Reference/Web_API_v3/index.html).
-
 ### SendGrid API v3
 
 The firmware uses [SendGrid](https://sendgrid.com/) API for sending the notification E-mails. Hence if you are
