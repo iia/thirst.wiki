@@ -26,6 +26,7 @@ The red LED indicates the reset state, the green LED the charging states and the
     <img
         width="248"
         height="254"
+        alt="Wio Node LED Locations"
         src="https://github.com/iia/thirst/blob/master/.github/res/img/hardware_wio_node_leds.png" />
     <p align="center">
         <b>Wio Node LED Locations.</b>
@@ -46,6 +47,7 @@ The following table describes the functionalities of the buttons.
     <img
         width="248"
         height="254"
+        alt="The 'Reset' (Green) and the 'Function' (Blue) buttons"
         src="https://github.com/iia/thirst/blob/master/.github/res/img/hardware_wio_node_buttons.png" />
     <p align="center">
         <b>The 'Reset' (Green) and the 'Function' (Blue) buttons.</b>
