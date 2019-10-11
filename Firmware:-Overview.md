@@ -14,6 +14,7 @@ The overall operation of the system can be represented with the following state 
 <div align="center">
     <img
         width="80%"
+        alt="Thirst Firmware State Diagram"
         src="https://github.com/iia/thirst/blob/master/.github/res/img/firmware_state_diagram.png" />
     <p>
         <b>Thirst Firmware State Diagram.</b>
