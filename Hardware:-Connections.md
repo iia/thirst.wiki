@@ -1,6 +1,6 @@
 ## Connecting the Sensor
 
-Any analog soil moisture sensor can be connected on *PORT1* of the Wio node. The *GPIO5/ADC* pin must be connected to the analog output of the sensor and the sensor must be powered from the port. Refer to the graphic *Port Pinout* for reference.
+Any analog soil moisture sensor can be connected on *PORT1* of the Wio Node. The *GPIO5/ADC* pin must be connected to the analog output of the sensor and the sensor must be powered from the port. Refer to the graphic *Port Pinout* for reference.
 
 :warning: **_NOTE: The maximum analog output of the connected sensor must not exceed 3.3V._**
 
