@@ -6,8 +6,8 @@ Any analog soil moisture sensor can be connected on *PORT1* of the Wio Node. The
 
 <p align="center">
     <img
-        alt="Port Pinout"
         width="35%"
+        alt="Port Pinout"
         src="https://github.com/iia/thirst/blob/master/.github/res/img/hardware_wio_node_pinout.png" />
     <p align="center">
         <strong>Port Pinout.</strong>
