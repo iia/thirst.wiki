@@ -1,4 +1,4 @@
-To switch the Wio Node into configuration mode refer to [this table](https://github.com/iia/thirst/wiki/Hardware:-LEDs-and-Buttons#button-functions).
+To switch the Wio Node into configuration mode (refer to [this table](https://github.com/iia/thirst/wiki/Hardware:-LEDs-and-Buttons#button-functions)).
 
 In configuration mode the Wio Node starts a WiFi access point. Initially the name of the access point would be of the form, *Thirst-XXX* where each *X* is a 1-byte hexadecimal number and the password of the access point will be *1234567890*.
 
