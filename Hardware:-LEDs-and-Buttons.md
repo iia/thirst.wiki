@@ -15,7 +15,7 @@ The red LED indicates the reset state, the green LED the charging states and the
 
 | LED   | Indicator | Description                                                                          |
 | ----- | --------- | ------------------------------------------------------------------------------------ |
-| Red   | ON        | The reset button is pressed. Indicates that the Wio Node is held in the reset state. |
+| Red   | ON        | Turns on when the sensor is powered up or when the reset button is pressed.          |
 | Green | ON        | Battery is being charged by the power provided by the Micro USB port. In this state the system uses power from the Micro USB port. |
 |       | OFF       | Battery is fully charged or operating from battery power and there is no Micro USB power present. |
 |       | BLINKING  | There is no battery present but the system is powered by the Micro USB port. |
