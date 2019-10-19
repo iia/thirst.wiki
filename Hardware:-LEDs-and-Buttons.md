@@ -37,11 +37,11 @@ The red LED indicates the reset state, the green LED the charging states and the
 
 The following table describes the functionalities of the buttons.
 
-| Button Operation                                                                  | Result              |
-| --------------------------------------------------------------------------------- | ------------------- |
-| Click the **RESET** button.                                                       | Reset.              |
-| Click the **RESET** button while holding the **FUNCTION** button.                 | Flashing mode.      |
-| Click the **RESET** button twice and then press and hold the **FUNCTION** button. | Configuration mode. |
+| Button Operation                                                                | Result              |
+| ------------------------------------------------------------------------------- | ------------------- |
+| Click the **RESET** button.                                                     | Reset.              |
+| Double click the **RESET** button while holding the **FUNCTION** button.        | Flashing mode.      |
+| Double click the **RESET** button, then press and hold the **FUNCTION** button. | Configuration mode. |
 
 <div align="center">
     <img
