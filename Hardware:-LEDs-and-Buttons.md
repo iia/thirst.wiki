@@ -41,7 +41,7 @@ The following table describes the functionalities of the buttons.
 | ------------------------------------------------------------------------------- | ------------------- |
 | Click the **RESET** button.                                                     | Reset.              |
 | Double click the **RESET** button while holding the **FUNCTION** button.        | Flashing mode.      |
-| Double click the **RESET** button, then press and hold the **FUNCTION** button. | Configuration mode. |
+| Double click the **RESET** button, then press and hold the **FUNCTION** button until the blue LED turns on. | Configuration mode. |
 
 <div align="center">
     <img
